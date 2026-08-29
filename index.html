@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#f7f1e7">
+  <title>Eslam & N | Wedding Invitation</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700&family=Great+Vibes&display=swap" rel="stylesheet">
+  <style>
+    :root{--gold:#b48a42;--gold2:#d8bd87;--ink:#4a3a28;--cream:#faf7f0;--line:#dbc99f}
+    *{box-sizing:border-box} html{scroll-behavior:smooth}
+    body{margin:0;background:var(--cream);color:var(--ink);font-family:Cairo,Arial,sans-serif}
+    .page{max-width:720px;margin:auto;overflow:hidden;background:linear-gradient(#fbf8f1,#fffdf9)}
+    .hero{min-height:100svh;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;padding:55px 24px 80px;
+      background:linear-gradient(rgba(255,253,249,.18),rgba(255,253,249,.18)),url("wedding-background.jpg") center/cover no-repeat;}
+    .hero:before,.hero:after{content:"";position:absolute;width:210px;height:210px;border-radius:50%;filter:blur(2px);opacity:.5}
+    .hero:before{left:-90px;top:35px;background:radial-gradient(circle,#d9c08f 0 4%,transparent 5% 14%,#eee2ca 15% 18%,transparent 19%)}
+    .hero:after{right:-90px;bottom:70px;background:radial-gradient(circle,#d9c08f 0 4%,transparent 5% 14%,#eee2ca 15% 18%,transparent 19%)}
+    .card{position:relative;z-index:1;width:min(100%,590px);padding:38px 24px;border:1px solid rgba(180,138,66,.5);border-radius:280px 280px 28px 28px;background:rgba(255,253,249,.78);box-shadow:0 25px 70px rgba(84,60,28,.13)}
+    .verse{font-size:16px;line-height:2;color:#9a7131;margin-bottom:18px}
+    .names{font-family:"Great Vibes",cursive;direction:ltr;font-size:82px;line-height:.9;color:var(--gold);margin:10px 0}
+    .amp{font-family:serif;font-size:38px;color:var(--gold2);display:block;margin:5px}
+    .invite{font-size:15px;line-height:2;margin:25px auto;max-width:420px}
+    .date-pill{direction:ltr;display:inline-block;unicode-bidi:embed;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:11px 28px;margin-top:10px;font-weight:700;color:#7e5b25}
+    .scroll{position:absolute;bottom:22px;left:50%;transform:translateX(-50%);width:44px;height:44px;border:1px solid var(--gold2);border-radius:50%;display:grid;place-items:center;color:var(--gold);animation:bounce 1.8s infinite}
+    @keyframes bounce{50%{transform:translate(-50%,7px)}}
+    section{padding:70px 22px;text-align:center}
+    .eyebrow{letter-spacing:4px;font-size:13px;color:#9a7131}
+    h2{font-family:Georgia,serif;font-weight:500;font-size:32px;margin:8px 0 25px;color:#73511f}
+    .orn{color:var(--gold);font-size:24px;margin:5px 0 35px}
+    .countdown{display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin:0 auto 45px;max-width:620px}
+    .unit{padding:15px 4px;border-left:1px solid #e4d7bc}.unit:last-child{border-left:0}
+    .num{font-family:Georgia,serif;font-size:38px;color:#5a4327}.label{font-size:11px;letter-spacing:2px;color:#9a8060}
+    .details{display:grid;gap:16px;text-align:right;max-width:560px;margin:auto}
+    .detail{display:flex;gap:18px;align-items:center;padding:17px;border-bottom:1px solid #eadfc9}
+    .icon{width:48px;height:48px;border:1px solid var(--gold2);border-radius:50%;display:grid;place-items:center;font-size:22px;color:var(--gold);flex:none}
+    .detail strong{display:block;font-size:17px}.date-ar{direction:rtl;unicode-bidi:isolate}.date-ar bdi{unicode-bidi:isolate;direction:rtl}.detail span{font-size:13px;color:#8c7960}
+    .buttons{display:grid;gap:12px;max-width:560px;margin:30px auto 0}
+    .btn{display:block;text-decoration:none;padding:16px 18px;border-radius:12px;border:1px solid var(--gold);font-weight:700}
+    .primary{background:var(--gold);color:white}.secondary{background:white;color:#80602c}
+    .note{margin:45px auto 0;font-family:Georgia,serif;font-size:20px;line-height:1.8;color:#72542b}
+    .music{position:fixed;z-index:20;left:12px;right:12px;bottom:12px;max-width:696px;margin:auto;background:rgba(47,43,38,.96);color:white;border-radius:18px;padding:10px 13px;display:flex;align-items:center;gap:12px;box-shadow:0 10px 35px rgba(0,0,0,.2)}
+    .music .disc{width:46px;height:46px;border-radius:12px;background:linear-gradient(135deg,#c9a35e,#6f532e);display:grid;place-items:center;font-size:22px}
+    .music-info{flex:1;text-align:right}.music-info b{display:block}.music-info small{color:#d9cdb9}
+    #musicBtn{width:44px;height:44px;border-radius:50%;border:1px solid #c9a35e;background:transparent;color:white;font-size:18px}
+    .hint{position:fixed;z-index:21;left:50%;top:18px;transform:translateX(-50%);background:#fffaf0;border:1px solid var(--line);color:#70552e;border-radius:30px;padding:9px 16px;font-size:12px;box-shadow:0 8px 25px rgba(0,0,0,.08);transition:.4s}
+    .hint.hide{opacity:0;pointer-events:none;transform:translate(-50%,-12px)}
+    footer{padding:55px 20px 120px;text-align:center;font-size:12px;color:#9a8a73}
+    @media(max-width:430px){.names{font-size:68px}.verse{font-size:14px}.countdown .num{font-size:31px}h2{font-size:28px}.card{padding:35px 17px}}
+  </style>
+</head>
+<body>
+<div class="page">
+  <div class="hint" id="hint">اضغط في أي مكان لتشغيل الموسيقى 🎵</div>
+  <audio id="audio" src="music.mp3" preload="auto" loop></audio>
+
+  <header class="hero" id="home">
+    <div class="card">
+      <div class="verse">﴿ وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُم مِّنْ أَنفُسِكُمْ أَزْوَاجًا لِّتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُم مَّوَدَّةً وَرَحْمَةً ﴾</div>
+      <div class="names">Eslam <span class="amp">&amp;</span> N</div>
+      <div class="invite">بكل الحب والسعادة، نتشرف بدعوتكم لمشاركتنا أجمل ليلة في حياتنا.</div>
+      <div class="date-pill">4 SEPTEMBER 2026 · 8:00 PM</div>
+    </div>
+    <a class="scroll" href="#details" aria-label="Scroll">⌄</a>
+  </header>
+
+  <section id="details">
+    <div class="eyebrow">THE BIG DAY</div>
+    <h2>موعدنا مع الفرح</h2>
+    <div class="orn">♡</div>
+    <div class="countdown" id="countdown">
+      <div class="unit"><div class="num" id="days">00</div><div class="label">DAYS</div></div>
+      <div class="unit"><div class="num" id="hours">00</div><div class="label">HOURS</div></div>
+      <div class="unit"><div class="num" id="mins">00</div><div class="label">MINUTES</div></div>
+      <div class="unit"><div class="num" id="secs">00</div><div class="label">SECONDS</div></div>
+    </div>
+
+    <div class="details">
+      <div class="detail"><div class="icon">📅</div><div><strong class="date-ar" dir="rtl">الجمعة، <bdi>٤ سبتمبر ٢٠٢٦</bdi></strong><span>موعدنا يوم الجمعة</span></div></div>
+      <div class="detail"><div class="icon">🕗</div><div><strong>8:00 مساءً</strong><span>في المساء</span></div></div>
+      <div class="detail"><div class="icon">📍</div><div><strong>Tulip</strong><span>يسعدنا حضوركم ومشاركتنا فرحتنا</span></div></div>
+    </div>
+
+    <div class="buttons">
+      <a class="btn primary" href="https://maps.app.goo.gl/UBpFbcdajTFL1XsR6?g_st=aw" target="_blank" rel="noopener">📍 Tulip — اللوكيشن</a>
+      <a class="btn secondary" id="shareBtn" href="#">↗ مشاركة الدعوة</a>
+    </div>
+
+    <div class="note">We can't wait to celebrate with you<br>♡</div>
+  </section>
+
+  <footer>Eslam &amp; N · Wedding Invitation · 2026</footer>
+</div>
+
+<div class="music">
+  <div class="disc">♫</div>
+  <div class="music-info"><b>فستانك الأبيض</b><small>حسين الجسمي</small></div>
+  <button id="musicBtn" aria-label="تشغيل الموسيقى">▶</button>
+</div>
+
+<script>
+  const target = new Date("2026-09-04T20:00:00+03:00").getTime();
+  function tick(){
+    const d = Math.max(0,target-Date.now());
+    const s=Math.floor(d/1000), days=Math.floor(s/86400), hours=Math.floor(s%86400/3600), mins=Math.floor(s%3600/60), secs=s%60;
+    document.getElementById("days").textContent=String(days).padStart(2,"0");
+    document.getElementById("hours").textContent=String(hours).padStart(2,"0");
+    document.getElementById("mins").textContent=String(mins).padStart(2,"0");
+    document.getElementById("secs").textContent=String(secs).padStart(2,"0");
+  }
+  tick(); setInterval(tick,1000);
+
+  const audio=document.getElementById("audio"), btn=document.getElementById("musicBtn"), hint=document.getElementById("hint");
+  async function playMusic(){
+    try{await audio.play(); btn.textContent="❚❚"; hint.classList.add("hide");}
+    catch(e){btn.textContent="▶";}
+  }
+  function toggleMusic(){
+    if(audio.paused){playMusic()}else{audio.pause();btn.textContent="▶";}
+  }
+  btn.addEventListener("click",toggleMusic);
+  ["click","touchstart"].forEach(ev=>document.addEventListener(ev,()=>{if(audio.paused)playMusic()},{once:false,passive:true}));
+  window.addEventListener("load",()=>{playMusic(); setTimeout(()=>hint.classList.remove("hide"),900); setTimeout(()=>hint.classList.add("hide"),6500)});
+
+  const shareBtn=document.getElementById("shareBtn");
+  shareBtn.addEventListener("click",async e=>{
+    e.preventDefault();
+    const data={title:"Eslam & N — Wedding Invitation",text:"يشرفنا حضوركم ومشاركتنا فرحتنا ❤️",url:location.href};
+    if(navigator.share){try{await navigator.share(data)}catch(_){}}
+    else{await navigator.clipboard.writeText(location.href);alert("تم نسخ رابط الدعوة");}
+  });
+</script>
+</body>
+</html>
